@@ -1,0 +1,1 @@
+"""Synthetic name association benchmark."""
