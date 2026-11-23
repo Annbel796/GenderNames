@@ -1,4 +1,4 @@
-# Name-based Gender Association: Multi-Source Data Enrichment
+# Gender Prediction & Data Enrichment
 
 **Portfolio project | Python · SQL · Data Quality · External Data · Optional LLM · Evaluation**
 
